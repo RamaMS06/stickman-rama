@@ -1,0 +1,7 @@
+# installed by scripts/setup.sh on each machine
+.venv/
+engine/node_modules/
+engine/tts/kokoro-v1.0.onnx
+engine/tts/voices-v1.0.bin
+__pycache__/
+.DS_Store
