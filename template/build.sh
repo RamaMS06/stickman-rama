@@ -1,7 +1,7 @@
 #!/bin/sh
-# <FILM> — Stickman Rama (1080×1920, 60 fps). Run from anywhere: sh build.sh   (VOICE_ONLY=1 stops after the voice)
+# <FILM> — Stickman Amar (1080×1920, 60 fps). Run from anywhere: sh build.sh   (VOICE_ONLY=1 stops after the voice)
 set -e
-SR=${SR:-$HOME/.claude/skills/stickman-rama}; export SR
+SR=${SR:-$HOME/.claude/skills/stickman-amar}; export SR
 F=$(cd "$(dirname "$0")" && pwd); N=$(basename "$F"); PY="$SR/.venv/bin/python"; R="$SR/engine/render"; SIZE=1080x1920; WORKERS=${WORKERS:-4}
 mkdir -p "$F/out"
 MISSING=$("$PY" -c "import json,sys,os;print(' '.join(l['id'] for l in json.load(open(sys.argv[1])) if not os.path.exists(os.path.join(sys.argv[2],l['id']+'.wav'))))" "$F/voice/lines.json" "$F/voice")

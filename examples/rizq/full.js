@@ -1,4 +1,4 @@
-// Rizq — "Every door looks closed": money worry at 2 AM, Qur'an 65:2–3. Stickman Rama (rig in index.html, icons in icons.js).
+// Rizq — "Every door looks closed": money worry at 2 AM, Qur'an 65:2–3. Stickman Amar (rig in index.html, icons in icons.js).
 // Green = only the heart connected to Allah. Red = the anxious heart and the worries pulling it.
 (function () {
   const DUR = 60;

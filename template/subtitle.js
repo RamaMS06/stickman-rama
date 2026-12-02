@@ -1,4 +1,4 @@
-// Stickman Rama — captions (STYLE.md §4). Replaces the flat subtitle line.
+// Stickman Amar — captions (STYLE.md §4). Replaces the flat subtitle line.
 // Short word-synced chunks (≤ 4 words) on a soft light card that lifts off the art, so it never fights the drawing:
 // spoken words ink, the word being said pops, upcoming words faint, key words get a highlighter swipe.
 // The card is light paper with dark type in every mood (like the ayah card). Classic script: needs g, C, W, clamp, lerp, mix, text.

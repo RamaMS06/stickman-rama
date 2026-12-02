@@ -1,6 +1,6 @@
 # Notices
 
-**Stickman Rama** (style, rules, skill workflow, kits `cinematic.js`, `subtitle.js`, `ending.js`, scene code, examples): © 2026 Rama (Hi Amar).
+**Stickman Amar** (style, rules, skill workflow, kits `cinematic.js`, `subtitle.js`, `ending.js`, scene code, examples): © 2026 Rama (Hi Amar).
 
 ## Third-party code
 

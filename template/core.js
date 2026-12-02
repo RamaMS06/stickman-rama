@@ -1,4 +1,4 @@
-// Stickman Rama — shared helpers (classic script: top-level names are shared with sc.js, full.js).
+// Stickman Amar — shared helpers (classic script: top-level names are shared with sc.js, full.js).
 // Timeline is built from the real voice lengths (voice/words.js): VT[i] = start of line i.
 const IDS = Object.keys(VOICE.dur).sort();
 // pause before each line (s): long ones are chapter turns / near-silences / card reading time

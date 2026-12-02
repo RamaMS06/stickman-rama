@@ -1,4 +1,4 @@
-// Stickman Rama — shared ending + thumbnail pieces (classic script; load after core.js, before full.js).
+// Stickman Amar — shared ending + thumbnail pieces (classic script; load after core.js, before full.js).
 // Every film ends with: [series films] a choice card "What would you do?" (A / B), then the Hi Amar follow banner.
 // Thumbnails: two per film (?scene=thumb&v=1 light, ?scene=thumb&v=2 lit-dark), each with a light source as the hook.
 // Needs from core.js: g, W, H, M, C, MOOD, text, hText, rrect, fade, fadeOut, easeOut, seg, pop, clamp, lerp, mix, TAU, WMI.

@@ -1,11 +1,11 @@
 ---
-name: stickman-rama
-description: Make a short vertical film (TikTok / Reels / Shorts, 1080×1920) in the creator's own art style "Stickman Rama" (formerly Stickman Ketenangan) for the Hi Amar channel, entirely in code. One stick figure, drawn everyday objects, Islamic everyday psychology ending in calm (du'a, falling light, shining Arabic ayah card), cinematic set pieces for one-person-vs-one-force scenes, word-synced caption cards, voice, score, two thumbnails and post copy. Use when the user asks for a video / film / short / reel / "buat video" in Stickman Rama or about an Islamic / self-reflection / akhirat topic for Hi Amar; also to revise the style or its kits. Self-contained: does not need the lemo-opuscar library.
+name: stickman-amar
+description: Make a short vertical film (TikTok / Reels / Shorts, 1080×1920) in the creator's own art style "Stickman Amar" (formerly Stickman Rama / Stickman Ketenangan) for the Hi Amar channel, entirely in code. One stick figure, drawn everyday objects, Islamic everyday psychology ending in calm (du'a, falling light, shining Arabic ayah card), cinematic set pieces for one-person-vs-one-force scenes, word-synced caption cards, voice, score, two thumbnails and post copy. Use when the user asks for a video / film / short / reel / "buat video" in Stickman Amar or about an Islamic / self-reflection / akhirat topic for Hi Amar; also to revise the style or its kits. Self-contained: does not need the lemo-opuscar library.
 ---
 
-# Stickman Rama: from idea to post
+# Stickman Amar: from idea to post
 
-`SR=~/.claude/skills/stickman-rama`. Everything is here; no other library or style needs to be opened.
+`SR=~/.claude/skills/stickman-amar`. Everything is here; no other library or style needs to be opened.
 
 | Path | What |
 |---|---|
@@ -48,6 +48,6 @@ Talk to the creator in their language (usually Indonesian). Films are in English
 
 ## Growing the style
 
-When a film proves a new piece (icon, scene recipe, cinematic force), copy it back: icons into `template/icons.js`, kits into `template/*.js`, rules into `style/STYLE.md` + a row in `style/CHANGES.md`. Keep `~/lemo-my-styles/stickman-rama/` as an archive only; this skill is the source of truth.
+When a film proves a new piece (icon, scene recipe, cinematic force), copy it back: icons into `template/icons.js`, kits into `template/*.js`, rules into `style/STYLE.md` + a row in `style/CHANGES.md`. Keep `~/lemo-my-styles/stickman-amar/` as an archive only; this skill is the source of truth.
 
 Licences and credits: `NOTICE.md` (engine code adapted from Lemo-Opuscar, MIT).

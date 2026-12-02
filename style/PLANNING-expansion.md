@@ -1,6 +1,6 @@
 # Planning: Expansion — Akhirat Scenes & Kesehatan Variant
 
-Two additions to Stickman Rama. Both reuse the existing camera system
+Two additions to Stickman Amar. Both reuse the existing camera system
 (`camAt`/`shot`/`toScreen`), `inset`, and `callout` — no new mechanism needed,
 only new icons + scene recipes.
 

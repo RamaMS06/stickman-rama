@@ -1,4 +1,4 @@
-# Stickman Rama — decision log
+# Stickman Amar — decision log
 
 Each row: what the starting point was, what the style does now, and the creator's reason. The first rows record how it grew out of a generic stick-figure explainer.
 
@@ -31,3 +31,4 @@ Each row: what the starting point was, what the style does now, and the creator'
 - 2026-12-02: §6b cinematic scene (one person vs one force): `cinematic.js` kit (perspective hall, dolly camera, solid pillars that break, giant gavel, hit-stop/shake/burst/shards/cracks/dust, knockout titles) + `demo-cinematic/` test scene. Creator: wanted shots like a reference with big set pieces, only when the explanation is the person alone, not comparisons.
 - 2026-12-02: captions `subtitle.js` (word-synced chunks on a light floating card, pop on the spoken word, key-word highlighter) replace the flat subtitle line; creator: subtitle flat and overlapped the art. §6b: `waterWall`, `crown`, `cam3` eye height; akhirat/azab rule for cinematic; test 2 `demo-cinematic-2/` (Pharaoh, 10:91).
 - 2026-12-02: renamed **Stickman Ketenangan → Stickman Rama** (slug `stickman-ketenangan` → `stickman-rama`, folder moved). Creator: it's their own art style and the name should set it apart. Calm stays the goal of the films; only the name changed. `.backup-*` folders keep the old name on purpose.
+- 2026-12-02: renamed **Stickman Rama → Stickman Amar** (slug `stickman-rama` → `stickman-amar`, skill `/stickman-amar`). Creator: name follows the Hi Amar brand.

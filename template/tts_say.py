@@ -2,7 +2,7 @@
 python tts_say.py voice/lines.json voice v04 v11   (run with the library venv python)"""
 import sys, os, json
 import numpy as np, soundfile as sf
-SKILL = os.environ.get('SR', os.path.expanduser('~/.claude/skills/stickman-rama'))
+SKILL = os.environ.get('SR', os.path.expanduser('~/.claude/skills/stickman-amar'))
 from kokoro_onnx import Kokoro
 k = Kokoro(os.path.join(SKILL, 'engine/tts/kokoro-v1.0.onnx'), os.path.join(SKILL, 'engine/tts/voices-v1.0.bin'))
 lines, out, ids = json.load(open(sys.argv[1])), sys.argv[2], set(sys.argv[3:])

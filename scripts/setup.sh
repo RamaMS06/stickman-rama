@@ -1,5 +1,5 @@
 #!/bin/sh
-# One-time setup of the Stickman Rama engine (idempotent). Needs: node ≥ 20, python 3.11–3.13, ffmpeg.
+# One-time setup of the Stickman Amar engine (idempotent). Needs: node ≥ 20, python 3.11–3.13, ffmpeg.
 # Reuses an existing install when found (LEMO=<old library> links its venv / node_modules / voice model instead of downloading again).
 set -e
 SR=$(cd "$(dirname "$0")/.." && pwd); E="$SR/engine"; cd "$E"

@@ -1,4 +1,4 @@
-# Stickman Rama — Style Prompt
+# Stickman Amar — Style Prompt
 
 The creator's own art style for the Hi Amar channel. Rendering engine and figure rig adapted from Lemo-Opuscar's open-source code (MIT); the style, rules and kits here are original.
 Default size: 1080×1920 (vertical 9:16 for TikTok, YouTube Shorts, Reels), 60 fps. Brand: Hi Amar (green accent, watermark top right).

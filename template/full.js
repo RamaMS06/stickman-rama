@@ -1,4 +1,4 @@
-// <FILM> — Stickman Rama. Timeline, titles, captions, thumbnails, events.
+// <FILM> — Stickman Amar. Timeline, titles, captions, thumbnails, events.
 const END = { next: '', handle: 'NEW EVERY WEEK' };              // series: add choice: { q, A, B }
 const T_END = DUR, DUR_ALL = +(DUR + endingLength(END)).toFixed(2); window.DUR = DUR_ALL;
 window.VO = IDS.map((id, i) => ({ id, t: VT[i], d: VOICE.dur[id] }));

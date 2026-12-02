@@ -3,7 +3,7 @@ import json,os,sys
 import numpy as np,soundfile as sf
 from scipy.signal import resample_poly
 from scipy.ndimage import uniform_filter1d
-SKILL=os.environ.get('SR',os.path.expanduser('~/.claude/skills/stickman-rama'));sys.path.insert(0,os.path.join(SKILL,'engine','audio'))
+SKILL=os.environ.get('SR',os.path.expanduser('~/.claude/skills/stickman-amar'));sys.path.insert(0,os.path.join(SKILL,'engine','audio'))
 from sfx import SR,add,bp,lp,hp,noise,brown,norm,env_exp,t_,pop,whoosh,thump,rumble,compress,limit
 HERE=os.path.dirname(os.path.abspath(__file__));E=json.load(open(os.path.join(HERE,'events.json')));DUR,EV=E['dur'],E['ev'];N=int(DUR*SR);at=lambda k:[e for e in EV if e['type']==k]
 fx=np.zeros((N,2),np.float32)

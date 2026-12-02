@@ -1,4 +1,4 @@
-// Stickman Rama — cinematic kit (STYLE.md §6b): ONE person against ONE big force.
+// Stickman Amar — cinematic kit (STYLE.md §6b): ONE person against ONE big force.
 // Classic script, load after index.html's inline script (uses g, C, W, H, clamp, lerp, mix, mulberry).
 // World for cinematic shots: X right, Y down (eye at 0, floor at Y = 1), Z away from the camera.
 // A camera is { z, f, VX, VY }: dolly = change z (real parallax, pillars rush past), VY = eye line on screen.
